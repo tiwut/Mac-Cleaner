@@ -1,0 +1,16 @@
+name: MacCleaner
+options:
+  bundleIdPrefix: com.maccleaner
+targets:
+  MacCleaner:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: Sources
+    info:
+      path: Info.plist
+      properties:
+        LSMinimumSystemVersion: "13.0"
+    entitlements:
+      path: MacCleanerPro.entitlements
